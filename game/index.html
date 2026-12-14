@@ -1071,7 +1071,9 @@ function drawTiles(){
      ctx.strokeStyle='rgba(96,110,60,.75)';ctx.lineWidth=1.5;
      for(let b=-2;b<3;b++){ctx.beginPath();ctx.moveTo(gx+b*2,gy);
       ctx.quadraticCurveTo(gx+b*3.4,gy-6,gx+b*5,gy-9-Math.abs(b));ctx.stroke();}}
-   diamond(c.x,c.y,null,'rgba(34,25,17,.20)',.9); // grid tipis overlay di atas tanah (contoh Ndoro)
+   /* Grid lebih tipis lagi atas kata Ndoro 14 Des 20:02: alpha .20->.10, lebar .9->.6.
+      Petak gerak tetap terbaca dari telegraph biru/merah yang jauh lebih kontras. */
+   diamond(c.x,c.y,null,'rgba(34,25,17,.10)',.6); // grid sangat tipis overlay di atas tanah
    if(isRubble(x,y)){ // broken cover stones with volume
      diamond(c.x,c.y,'rgba(78,107,69,.34)',PAL.cover_green,2);
      for(const[ox,oy,r]of[[-18,3,11],[2,-5,14],[19,6,9],[-4,10,9],[12,-9,7]]){
